@@ -88,5 +88,3 @@ Power BI, Power Query, DAX
 ## Author
 **Sara Atef**, Business Information Systems student
 LinkedIn:https://www.linkedin.com/in/sara-atef-bis
-**Sara Atef**, Business Information Systems student
-LinkedIn: ADD-YOUR-LINK-HERE
